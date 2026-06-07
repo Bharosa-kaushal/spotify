@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>spotify clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- this is navbar -->
+
+    <nav>
+        <ul>
+            <li class="brand"><img src="logo.png" alt="Spotify">Spotify</li>
+            <li>Home</li>
+
+            <li>About</li>
+
+        </ul>
+
+        <!-- this is main container -->
+
+    </nav>
+
+    <div class="nav-Container">
+
+        <h1>Best of NCS - No Copyright Sounds</h1>
+
+        <div class="Song-List">
+            <img src="pic 1_jpg.jpg" alt="img1">
+            <span class="song-name">Love Me Like You Do</span>
+            <span class="duration">02:36</span>
+            <i class="fa-regular fa-circle-play"></i>
+        </div>
+
+        <div class="Song-List">
+            <img src="pic_2jpg.jpg" alt="img2">
+            <span class="song-name">7 Rings</span>
+            <span class="duration">00:36</span>
+            <i class="fa-regular fa-circle-play"></i>
+        </div>
+
+        <div class="Song-List">
+            <img src="pic4_jpg.jpg" alt="img4">
+            <span class="song-name">Gangsta</span>
+            <span class="duration">00:15</span>
+            <i class="fa-regular fa-circle-play"></i>
+        </div>
+
+        <div class="Song-List">
+            <img src="pic3_jpg.jpg" alt="img3">
+            <span class="song-name">Baby</span>
+            <span class="duration">02:36</span>
+            <i class="fa-regular fa-circle-play"></i>
+
+        </div>
+
+        <div class="Song-List">
+            <img src="pic5_jpg.jpg" alt="img5">
+            <span class="song-name">Women</span>
+            <span class="duration">01:07</span>
+            <i class="fa-regular fa-circle-play"></i>
+        </div>
+
+        <span class="currentTime">00:00</span>
+        <span class="durationTime">00:00</span>
+
+
+
+        <div class="background-img">
+            <!-- <img src="background img.jpg" alt="singer"> -->
+        </div>
+
+    </div>
+
+    <!-- this is footer -->
+
+    <div class="Footer">
+        <div class="progress-bar">
+            <input type="range" name="range" min="0" value="0" max="100">
+        </div>
+
+        <div class="playback-control">
+            <i class="fa-solid fa-backward-step fa-2x" id="Previous"></i>
+            <i class="fa-regular fa-circle-pause fa-2x" id="Pause"></i>
+            <i class="fa-solid fa-forward-step fa-2x" id="forward"></i>
+        </div>
+
+
+        <div class="gif">
+            <lottie-player id="musicAnimation" id="musicAnimation" src="soundwave.json.json" background="transparent"
+                speed="1" width="40px" ; height="40px" loop>
+
+            </lottie-player>
+
+            <span id="currentSongName"></span>
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
